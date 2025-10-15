@@ -1,6 +1,10 @@
-💻Note 2: AWS Foundations | Example of S3 usage
+\# 💻Note 2: AWS Foundations | Example of S3 usage
 
-👉What is S3?
+
+
+\## 👉What is S3?
+
+
 
 S3 is an AWS tool known as bucket that used to process files.
 
@@ -10,5 +14,5 @@ The following diagram shows a payment being processed and "getting inside" a clo
 
 
 
-Diagram of note 2
+!\[Diagram of note 2](payment\_process\_through\_S3.drawio.png)
 
